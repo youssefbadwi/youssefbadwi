@@ -59,7 +59,7 @@ Let's build something cool together or just talk tech!
   <a href="https://www.linkedin.com/in/youssef-shabban-800904277/" target="_blank">
     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://youtube.com/@DopaCode" target="_blank">
+  <a href="http://www.youtube.com/@%D8%AF%D9%88%D8%A8%D8%A7%D9%83%D9%88%D8%AF" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube" />
   </a>
 </p>
